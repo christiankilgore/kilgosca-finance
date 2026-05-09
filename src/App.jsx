@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+himport React, { useState, useEffect } from 'react'
 import { initializeApp } from 'firebase/app'
 import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, setDoc, updateDoc } from 'firebase/firestore'
 import { getAuth, onAuthStateChanged, signOut } from 'firebase/auth'
@@ -24,7 +24,7 @@ const db = getFirestore(app)
 const auth = getAuth(app)
 
 export default function App() {
-  const [user, setUser] = useState(null)
+  const [user, setUser] = useState({ uid: 'test-user' })
   const [currentPage, setCurrentPage] = useState('home')
   const [familyData, setFamilyData] = useState(null)
   const [loading, setLoading] = useState(true)
