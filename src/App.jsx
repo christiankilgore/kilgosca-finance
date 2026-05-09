@@ -1,4 +1,4 @@
-himport React, { useState, useEffect } from 'react'
+import React, { useState, useEffect } from 'react'
 import { initializeApp } from 'firebase/app'
 import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, setDoc, updateDoc } from 'firebase/firestore'
 import { getAuth, onAuthStateChanged, signOut } from 'firebase/auth'
