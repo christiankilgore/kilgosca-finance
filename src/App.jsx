@@ -102,10 +102,6 @@ export default function App() {
     )
   }
 
-  if (!user) {
-    return <Login />
-  }
-
   return (
     <div className="min-h-screen bg-background">
       <Header
